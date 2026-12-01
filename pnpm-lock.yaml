@@ -57,8 +57,8 @@ importers:
         specifier: ^2.4.2
         version: 2.4.2
       jotai:
-        specifier: 3.0.0-alpha.0
-        version: 3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.1)
+        specifier: 3.1.0
+        version: 3.1.0(@types/react@19.2.7)(react@19.2.1)
       jotai-effect:
         specifier: 'link:'
         version: 'link:'
@@ -1274,9 +1274,9 @@ packages:
     resolution: {integrity: sha512-rg9zJN+G4n2nfJl5MW3BMygZX56zKPNVEYYqq7adpmMh4Jn2QNEwhvQlFy6jPVdcod7txZtKHWnyZiA3a0zP7A==}
     hasBin: true
 
-  jotai@3.0.0-alpha.0:
-    resolution: {integrity: sha512-g5QiW70SgjIKMuw4js6j2dqHuXIib22qUL68ndCzym2i3RIcee78ftKflGtDJLkH+u1Fykjg4sfCx46+e3nkFA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
+  jotai@3.1.0:
+    resolution: {integrity: sha512-WF8XycAynX1HqDuJuyG8RVqN/oXhXB6ZAbBXkvFt32zlpdlUMZT7I2jRbDqCOP42QCYmuBUiCfpWGl39o1sTfg==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
       '@types/react': '>=18.0.0'
       react: '>=18.0.0'
@@ -3090,7 +3090,7 @@ snapshots:
 
   jiti@2.4.2: {}
 
-  jotai@3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.1):
+  jotai@3.1.0(@types/react@19.2.7)(react@19.2.1):
     optionalDependencies:
       '@types/react': 19.2.7
       react: 19.2.1
